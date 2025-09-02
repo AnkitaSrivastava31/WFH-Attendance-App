@@ -1,0 +1,46 @@
+[versions]
+android-gradle-plugin = "8.5.2"
+google-maps = "18.2.0"
+google-location = "21.0.1"
+firebase-bom = "33.1.0"
+room = "2.6.1"
+lifecycle = "2.6.2"
+retrofit = "2.9.0"
+
+[libraries]
+# AndroidX core
+appcompat = { module = "androidx.appcompat:appcompat", version = "1.6.1" }
+material = { module = "com.google.android.material:material", version = "1.9.0" }
+activity = { module = "androidx.activity:activity", version = "1.7.2" }
+constraintlayout = { module = "androidx.constraintlayout:constraintlayout", version = "2.1.4" }
+
+# Google Maps + Location
+google-maps = { module = "com.google.android.gms:play-services-maps", version.ref = "google-maps" }
+google-location = { module = "com.google.android.gms:play-services-location", version.ref = "google-location" }
+
+# Firebase (using BOM)
+firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebase-bom" }
+firebase-auth = { module = "com.google.firebase:firebase-auth" }
+firebase-firestore = { module = "com.google.firebase:firebase-firestore" }
+
+# Room Database
+room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+
+# Lifecycle (MVVM)
+lifecycle-livedata = { module = "androidx.lifecycle:lifecycle-livedata", version.ref = "lifecycle" }
+lifecycle-viewmodel = { module = "androidx.lifecycle:lifecycle-viewmodel", version.ref = "lifecycle" }
+
+# Retrofit
+retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
+retrofit-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "retrofit" }
+
+# Test Libraries
+junit = { module = "junit:junit", version = "4.13.2" }
+ext-junit = { module = "androidx.test.ext:junit", version = "1.1.5" }
+espresso-core = { module = "androidx.test.espresso:espresso-core", version = "3.5.1" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "android-gradle-plugin" }
+google-services = { id = "com.google.gms.google-services", version = "4.4.1" }
